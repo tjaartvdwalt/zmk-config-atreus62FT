@@ -2,6 +2,17 @@
 #include <dt-bindings/zmk/keys.h>
 
 / {
+    combos {
+        compatible = "zmk,combos";
+
+        /* Top-left + top-right corner keys: unlock ZMK Studio */
+        studio_unlock_combo {
+            bindings = <&studio_unlock>;
+            key-positions = <0 11>;
+            timeout-ms = <100>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
